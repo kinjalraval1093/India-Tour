@@ -1,0 +1,375 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.navbar .nav-link
+{
+    color:white !important;
+}
+ /* .nav-link:hover
+{
+    color: yellow !important;
+} */
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: yellow !important;
+}
+.navbar {
+    background-color: #00003260 !important;
+   
+
+}
+/* form .search{
+    border: 1px solid yellow;
+    color:yellow;
+}
+form .search:hover{
+    background-color: yellow;
+    color:#000032;
+} */
+.dropdown-menu .dropdown-item
+{
+    background-color:blue;
+    color: white;
+}
+.dropdown-menu .dropdown-item:hover
+{
+    background-color:white;
+    color: #1eadeb;
+
+
+}
+.dropdown-menu
+{
+    background-color: #1eadeb;
+    
+}
+
+.nav-item {
+  list-style-type: none;
+  display: inline-block;
+  margin: 5px 10px;
+
+}
+
+.nav-item>.nav-link {
+  color: #333;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+}
+
+.nav-item >.nav-link::after {
+  content: "";
+  display: block;
+  margin: auto;
+  height: 3px;
+  width: 0;
+  top: 5px;
+  background: yellow;
+  transition: all 0.3s;
+  
+}
+
+li > a:hover::after, li > a.active-nav::after {
+  width: 100%;
+  background: blue;
+}
+.header
+{
+    position: absolute;
+    left:0;
+    right:0;
+    top:0;
+    z-index: 11;
+}
+
+ .carousel-inner .carousel-caption
+{
+  color:white !important;
+}
+.slider-block .carousel-inner{
+    -border: 1px solid red;
+    height: 100vh;
+}
+.slider-block .carousel-inner .carousel-item{
+    height: 100%;
+}
+.slider-block .carousel-inner img{
+    height: 100%;object-fit: cover;
+    background-size: cover;
+}
+
+ .regions .card
+{
+    width:250px;
+    height: 250px;
+    overflow: hidden;
+   position: relative;
+   border-radius:10%;
+   
+   
+    
+}
+.regions .card img{
+   width:100%;
+   height: 100%;
+   
+   object-fit:cover;
+   -background-size: 100% 100%;
+   border-radius:10%;
+   display: block;margin: 0;
+}
+ 
+.regions h5 a{
+  
+         background: rgba(2, 49, 77, 0.7);
+         text-decoration: none;
+         color:white !important;
+         position: absolute;
+         bottom: -100%;
+         left: 0;
+         height: 100%;
+         width: 100%;
+         box-sizing: border-box;
+         transition: all 0.6s;
+         transition-timing-function: 0.8s;
+         display: flex;
+         justify-content: center; 
+         align-items: center;
+         overflow: hidden;
+         object-fit:cover;
+         margin: 0;
+      }
+
+ .regions .card:hover  a {
+         bottom:0;
+        
+      }
+
+      .regions .card:hover img{
+         filter: blur(2px);
+      }
+
+      .regions .card:hover{
+         box-shadow: 4px 4px 4px silver;
+      }
+
+
+       .atraction 
+      {
+        margin-block: 40px;
+        height: 700px;
+        width:100%;
+        background-image: url("../images/attraction-bg\ \(1\).jpg");
+        background-size: cover;
+        background-size: 100% 100%;
+        padding-block: 20px;
+         
+      }
+
+     .atraction .item{
+        
+        height: 370px;
+        width:250px;
+       border-radius: 10%;
+        position: relative;
+       border:2px solid skyblue;
+        overflow: hidden;
+      }
+      .atraction .item img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10%;
+      }
+
+         .atraction .content {
+         background: rgb(2, 49, 77, 0.7);
+         color:#231942;
+         position: absolute;
+         bottom: -100%;
+         left: 0;
+         height: 100%;
+         width: 100%;
+         border-radius: 10%;
+         box-sizing: border-box;
+         transition: all 0.6s;
+         transition-timing-function: 0.8s;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         margin:0;
+         color: white;
+        
+
+
+      } 
+      
+      .atraction .item:hover .content {
+         bottom: 0;
+       
+    }
+     
+     
+      .contact
+      {
+         height: 700px;
+        width:100%;
+      background-image: url("../images/connect-us.jpg");
+      background-size: cover;
+      background-size: 100% 100%;
+      
+       
+      }
+      .footer{
+       background-image: url("../images/hawa_mahal.jpg");
+      }
+      
+
+      .modal-backdrop{
+       background-color: #00000070;
+       
+      }
+
+      .place_des .des{
+        text-align:justify;
+        
+      }
+      .place_img img{
+        position: sticky;
+        top:10%;
+      }
+      .registration
+       {
+       -background-color: #c2d5e8ff;
+       background-image: url("../images/connect-us.jpg");
+      background-size: cover;
+      background-size: 100% 100%;
+      
+        
+       }
+        .reg_form {
+            width: 600px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+        }
+        .reg_form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+          .login_form
+        {
+            width:400px;
+        }
+
+        input[type="text"].otp-input,
+input[type="email"].otp-input {
+  border: 2px dashed #28a745;
+  font-weight: bold;
+}
+
+html{
+            scroll-behavior: smooth;
+        }
+
+         #top{
+            position:fixed;
+            right: 35px;
+            bottom: 55px;
+            display: none;
+        }
+
+      .btn-group .btn-group:hover{
+           color:white;
+      }  
+
+
+
+      .dropdown {
+  position: relative;
+  font-size: 14px;
+  color: #333;
+}
+
+.dropdown .dropdown-list {
+  padding: 12px;
+  background: #fff;
+  position: absolute;
+  top: 30px;
+  left: 2px;
+  right: 2px;
+  box-shadow: 0 1px 2px 1px rgba(0, 0, 0, 0.15);
+  transform-origin: 50% 0;
+  transform: scale(1, 0);
+  transition: transform 0.15s ease-in-out 0.15s;
+  max-height: 66vh;
+  overflow-y: scroll;
+}
+
+.dropdown .dropdown-option {
+  display: block;
+  padding: 8px 12px;
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+}
+
+.dropdown .dropdown-label {
+  display: block;
+  height: 30px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dropdown .dropdown-label:before {
+  content: "▼";
+  float: right;
+}
+
+.dropdown.on .dropdown-list {
+  transform: scale(1, 1);
+  transition-delay: 0s;
+}
+
+.dropdown.on .dropdown-list .dropdown-option {
+  opacity: 1;
+  transition-delay: 0.2s;
+}
+
+.dropdown.on .dropdown-label:before {
+  content: "▲";
+}
+
+.dropdown [type="checkbox"] {
+  position: relative;
+  top: -1px;
+  margin-right: 4px;
+}
+
+.dropdown-search {
+  z-index: 10;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.search-input {
+    width: calc(100% - 30px);
+    padding: 6.5px 20px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    border-right: 0;
+}

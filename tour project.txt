@@ -1,0 +1,60 @@
+Admin Portal
+	Login
+		AdminMaster
+			admId
+			admName
+			admEmail
+			admContact
+			admPassword
+			admRole
+			admStatus
+	Dashboard
+	State	=>	CRUD
+		StateMaster
+			stmId
+			stmName
+			stmStatus
+	City	=>	CRUD
+		CityMaster
+			ctmId
+			stmId
+			ctmName
+			ctmStatus
+	Place Management
+		PlaceMaster
+			pcmId
+			ctmId
+			pcmTitle
+			pcmDescription
+			pcmImage
+			pcmStatus
+		PlaceGallery
+			pcgId
+			pcmId
+			pcgImage
+			pcgDescription
+	Booking Management
+	Guide Management
+	Reports
+
+
+State
+	index.php
+	create.php
+	edit.php
+	delete.php
+City
+	
+
+
+Guest Portal
+	Place View
+	Login/Registration
+	Booking 
+	Profile Management
+
+Places
+	Index.php
+	create
+	edit
+

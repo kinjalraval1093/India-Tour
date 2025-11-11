@@ -1,0 +1,6 @@
+Button Click
+	Random No Generate
+	Ajax throught add table
+	Email Send
+	Success
+	Hide/Show

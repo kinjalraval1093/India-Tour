@@ -1,0 +1,39 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+body{
+    
+    height:100vh;
+    background-image: url("../image/image2.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-size: 100% 100%;
+   
+   
+   
+}
+
+.row
+{
+    height:100vh;
+}
+.login_form
+{
+    width:450px;
+    border-radius: 10%;
+     
+} 
+
+.login
+{
+    height:45px;
+    font-size: 20px;
+}
+

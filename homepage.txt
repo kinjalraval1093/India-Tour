@@ -1,0 +1,8 @@
+HomePage
+Manubar
+Slider/Banner
+State Section
+About
+New Added Place
+Contact (Map)
+Footer

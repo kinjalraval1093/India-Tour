@@ -1,0 +1,22 @@
+ <div class="mb-3">
+                  <label for="" class="form-label">Select Place : </label>
+                  <select data-mdb-select-init multiple data-mdb-container="#exampleModal" data-mdb-filter="true">
+
+                    <?php
+               
+               while($place = mysqli_fetch_array($ptResult))
+                 
+              {              
+                 
+              ?>
+                    <option value="<?php echo $place['placeID']; ?>" <?php echo
+                      $placename==$place['placeTitle']? "selected" : "" ; ?>>
+                      <?php echo $place['placeTitle']; ?>
+                    </option>
+                    <?php
+            }
+          
+            ?>
+
+                  </select>
+                </div>

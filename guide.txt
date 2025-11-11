@@ -1,0 +1,43 @@
+		9:44 AM 8/7/2025GuideMaster
+gudId
+gudName
+gudContact
+cityId
+gudIsFree 
+gudStatus 
+
+
+
+BookingMaster
+
+bkmId
+placeId
+guideId
+bkmName
+bkmEmail
+bkmContact
+bkmDate
+bkmLanguage
+bkmStatus	//	Pending/Running/Complete/Cancel
+
+
+User fill the form for book a guide
+admin can check booking and verify
+admin assign guide which gudIsFree = true
+
+reg_name	
+reg_cont	
+reg_email	
+reg_pass
+reg_country
+reg_doc_name
+reg_doc_no
+reg_status10:23 AM 8/12/202510:26 AM 8/12/2025
+
+
+
+
+
+
+
+
